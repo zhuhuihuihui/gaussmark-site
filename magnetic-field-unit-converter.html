@@ -1,0 +1,77 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Magnetic Field Converter: Gauss, Tesla, µT, mT</title>
+<meta name="description" content="Free magnetic field unit converter: gauss to tesla, µT, mT, nT and milligauss, with a table of typical field strengths from Earth's field to MRI.">
+<link rel="canonical" href="https://scottzhu.com/gaussmark-site/magnetic-field-unit-converter.html">
+<meta name="apple-itunes-app" content="app-id=6841320707">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="Magnetic Field Converter: Gauss, Tesla, µT, mT"><meta property="og:description" content="Free magnetic field unit converter: gauss to tesla, µT, mT, nT and milligauss, with a table of typical field strengths from Earth's field to MRI.">
+<meta property="og:url" content="https://scottzhu.com/gaussmark-site/magnetic-field-unit-converter.html"><meta property="og:image" content="https://scottzhu.com/gaussmark-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Magnetic Field Converter: Gauss, Tesla, µT, mT">
+<meta name="twitter:description" content="Free magnetic field unit converter: gauss to tesla, µT, mT, nT and milligauss, with a table of typical field strengths from Earth's field to MRI."><meta name="twitter:image" content="https://scottzhu.com/gaussmark-site/shot.jpg">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Magnetic Field Unit Converter", "url": "https://scottzhu.com/gaussmark-site/magnetic-field-unit-converter.html", "description": "Converts magnetic flux density between tesla, millitesla, microtesla, nanotesla, gauss, kilogauss and milligauss.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Scott Zhu", "url": "https://scottzhu.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many gauss are in a tesla?", "acceptedAnswer": {"@type": "Answer", "text": "10,000. One tesla is 10,000 gauss, so one gauss is 0.0001 T, or 100 µT."}}, {"@type": "Question", "name": "How do I convert microtesla to milligauss?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply by 10. One microtesla is 10 milligauss, so Earth's field of about 50 µT is about 500 mG."}}, {"@type": "Question", "name": "How strong is Earth's magnetic field?", "acceptedAnswer": {"@type": "Answer", "text": "About 25 to 65 µT (0.25 to 0.65 G) at the surface: weakest near the equator and strongest near the magnetic poles."}}, {"@type": "Question", "name": "Can this page measure a magnetic field with my phone?", "acceptedAnswer": {"@type": "Answer", "text": "No. Web browsers can't read the iPhone's magnetometer, so this page only converts numbers. The Gaussmark app reads the magnetometer and detects iron, steel and magnets."}}]}</script>
+</head><body><main>
+<nav><a href="./">Gaussmark</a><a href="magnetic-field-unit-converter.html">Unit converter</a><a href="how-to-find-a-stud-with-your-phone.html">Find a stud</a><a href="can-a-phone-detect-gold.html">Phones and gold</a><a href="support">Support</a></nav>
+<p class="k">Free tool · works in your browser</p>
+<h1>Magnetic field unit converter</h1>
+<p>Convert a magnetic field between gauss, tesla, millitesla, microtesla, nanotesla and milligauss. Type a value and every unit updates.</p>
+
+<form class="tool" onsubmit="return false">
+<div class="grid">
+<div><label for="v">Value</label><input id="v" type="text" inputmode="decimal" value="50" autocomplete="off" aria-describedby="vhelp"></div>
+<div><label for="u">Unit</label><select id="u"></select></div></div>
+<p class="note" id="vhelp">Decimals or scientific notation, such as 0.5 or 2.5e-5.</p>
+<table aria-live="polite"><caption class="note" style="text-align:left">Equals</caption><tbody id="out"></tbody></table>
+</form>
+
+<h2>Typical magnetic field strengths</h2>
+<p>Rough, order-of-magnitude values. Fields fall off quickly with distance, so the number depends on how close you are.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Typical magnetic field strengths"><table><thead><tr><th scope="col">Source</th><th scope="col">µT</th><th scope="col">Gauss</th><th scope="col">Tesla</th></tr></thead><tbody>
+<tr><td>Earth's field at the surface</td><td>25–65</td><td>0.25–0.65</td><td>2.5–6.5 × 10⁻⁵</td></tr>
+<tr><td>Change that Gaussmark's High sensitivity flags as metal</td><td>3</td><td>0.03</td><td>3 × 10⁻⁶</td></tr>
+<tr><td>Fridge magnet, at its surface</td><td>about 5,000</td><td>about 50</td><td>about 0.005</td></tr>
+<tr><td>Small neodymium magnet, at its surface</td><td>200,000–500,000</td><td>2,000–5,000</td><td>0.2–0.5</td></tr>
+<tr><td>Loudspeaker magnet, in the gap</td><td>about 1,000,000</td><td>about 10,000</td><td>about 1</td></tr>
+<tr><td>Hospital MRI scanner</td><td>1,500,000–3,000,000</td><td>15,000–30,000</td><td>1.5–3</td></tr>
+<tr><td>Strongest steady lab magnets</td><td>about 45,000,000</td><td>about 450,000</td><td>about 45</td></tr>
+</tbody></table></div>
+
+<h2>How to use it</h2>
+<p>Type the number you have and pick its unit. Every other unit is listed underneath, rounded to four significant figures. Very large and very small values are written in powers of ten, so 2.5 × 10⁻⁵ T means 0.000025 T, which is 25 µT.</p>
+<p>The common conversions are easy to remember: 1 tesla = 10,000 gauss, 1 gauss = 100 µT, and 1 µT = 10 mG. Phone apps, including Gaussmark, usually show microtesla. Gauss meters for magnets often read in gauss or millitesla, and EMF meters often read in milligauss.</p>
+<h2>What the units mean</h2>
+<p>All of these units measure magnetic flux density, the strength of a magnetic field at a point, written B. The tesla (T) is the SI unit. The gauss (G) is the older CGS unit and is still common on magnet data sheets: 1 G is exactly 0.0001 T. Earth's field is about half a gauss, which is why small fields are usually given in microtesla or milligauss.</p>
+<p>This page only converts numbers. <strong>Web browsers can't read the iPhone's magnetometer</strong>, so no web page can measure a field or find metal on an iPhone. For that, the Gaussmark app reads the magnetometer directly. To see what a phone can and can't detect, read <a href="can-a-phone-detect-gold.html">can a phone detect gold?</a> (it can't) and <a href="how-to-find-a-stud-with-your-phone.html">how to find a stud with your phone</a>.</p>
+
+<h2>FAQ</h2>
+<h3>How many gauss are in a tesla?</h3>
+<p>10,000. One tesla is 10,000 gauss, so one gauss is 0.0001 T, or 100 µT.</p>
+<h3>How do I convert microtesla to milligauss?</h3>
+<p>Multiply by 10. One microtesla is 10 milligauss, so Earth's field of about 50 µT is about 500 mG.</p>
+<h3>How strong is Earth's magnetic field?</h3>
+<p>About 25 to 65 µT (0.25 to 0.65 G) at the surface: weakest near the equator and strongest near the magnetic poles.</p>
+<h3>Can this page measure a magnetic field with my phone?</h3>
+<p>No. Web browsers can't read the iPhone's magnetometer, so this page only converts numbers. The Gaussmark app reads the magnetometer and detects iron, steel and magnets.</p>
+
+<div class="cta"><h2>Get the full version on iPhone</h2>
+<p>Gaussmark reads your iPhone's magnetometer and shows the field in µT, with how far it moves from the zero you set. Sweep the top of the phone over a wall or floor and it finds iron, steel and magnets a few centimetres away: screws in studs, nails, a dropped needle. It does not detect gold, silver, copper or aluminium, and it can't tell how deep something is. The detector is free with no ads; Gaussmark Pro, a one-time purchase, adds detector sound and a field graph with CSV export.</p>
+<p><a class="btn" href="https://apps.apple.com/app/id6841320707?ct=web-gaussmark-tool">Download Gaussmark on the App Store</a></p></div>
+<footer>© 2026 Scott Zhu · <a href="privacy">Privacy</a> · <a href="support">Support</a> · <a href="https://scottzhu.com/apps.html">More apps</a></footer></main>
+<script src="field.js"></script>
+<script>
+(function () {
+  var F = window.Field, $ = function (id) { return document.getElementById(id); };
+  F.UNITS.forEach(function (u) { var o = document.createElement("option"); o.value = u.id; o.textContent = u.name; if (u.id === "uT") o.selected = true; $("u").appendChild(o); });
+  function update() {
+    var raw = $("v").value.trim().replace(/,/g, "").replace(/\u00d7\s*10\^?/, "e"), v = Number(raw), from = $("u").value;
+    if (raw === "" || !isFinite(v)) { $("v").setAttribute("aria-invalid", "true"); $("out").innerHTML = '<tr><td>Enter a number</td><td></td></tr>'; return; }
+    $("v").removeAttribute("aria-invalid");
+    var rows = "";
+    F.UNITS.forEach(function (u) { if (u.id !== from) rows += "<tr><td>" + u.name + "</td><td>" + F.format(F.convert(v, from, u.id)) + "</td></tr>"; });
+    $("out").innerHTML = rows;
+  }
+  $("v").addEventListener("input", update); $("u").addEventListener("change", update);
+  update();
+})();
+</script></body></html>

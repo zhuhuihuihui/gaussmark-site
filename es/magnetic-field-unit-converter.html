@@ -1,0 +1,80 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conversor de campo magnético: gauss, tesla, µT, mT</title>
+<meta name="description" content="Conversor gratis de campo magnético: gauss a tesla, µT, mT, nT y miligauss, con intensidades típicas del campo terrestre a la resonancia magnética.">
+<meta name="apple-itunes-app" content="app-id=6841320707">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="Conversor de campo magnético: gauss, tesla, µT, mT"><meta property="og:description" content="Conversor gratis de campo magnético: gauss a tesla, µT, mT, nT y miligauss, con intensidades típicas del campo terrestre a la resonancia magnética.">
+<meta property="og:url" content="https://scottzhu.com/gaussmark-site/es/magnetic-field-unit-converter.html"><meta property="og:image" content="https://scottzhu.com/gaussmark-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Conversor de campo magnético: gauss, tesla, µT, mT">
+<meta name="twitter:description" content="Conversor gratis de campo magnético: gauss a tesla, µT, mT, nT y miligauss, con intensidades típicas del campo terrestre a la resonancia magnética."><meta name="twitter:image" content="https://scottzhu.com/gaussmark-site/shot.jpg">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/gaussmark-site/es/magnetic-field-unit-converter.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/gaussmark-site/magnetic-field-unit-converter.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/gaussmark-site/de/magnetic-field-unit-converter.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/gaussmark-site/es/magnetic-field-unit-converter.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/gaussmark-site/fr/magnetic-field-unit-converter.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/gaussmark-site/ja/magnetic-field-unit-converter.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/gaussmark-site/ko/magnetic-field-unit-converter.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/gaussmark-site/zh-hans/magnetic-field-unit-converter.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/gaussmark-site/zh-hant/magnetic-field-unit-converter.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/gaussmark-site/magnetic-field-unit-converter.html"><meta property="og:locale" content="es_ES"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Conversor de unidades de campo magnético", "url": "https://scottzhu.com/gaussmark-site/es/magnetic-field-unit-converter.html", "description": "Convierte la densidad de flujo magnético entre tesla, militesla, microtesla, nanotesla, gauss, kilogauss y miligauss.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requiere JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type":"Person","name":"Scott Zhu","alternateName":"建慧 朱","url":"https://scottzhu.com/","sameAs":["https://apps.apple.com/us/developer/id1037626265"]}, "inLanguage": "es"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Cuántos gauss tiene un tesla?", "acceptedAnswer": {"@type": "Answer", "text": "Un tesla son 10.000 gauss, así que un gauss es 0,0001 T, o 100 µT."}}, {"@type": "Question", "name": "¿Cómo convierto microtesla a miligauss?", "acceptedAnswer": {"@type": "Answer", "text": "Para pasar de microtesla a miligauss, multiplica por 10. Un microtesla son 10 miligauss, así que el campo terrestre de unos 50 µT equivale a unos 500 mG."}}, {"@type": "Question", "name": "¿Qué intensidad tiene el campo magnético de la Tierra?", "acceptedAnswer": {"@type": "Answer", "text": "El campo magnético de la Tierra mide de 25 a 65 µT (0,25 a 0,65 G) en la superficie: es más débil cerca del ecuador y más fuerte cerca de los polos magnéticos."}}, {"@type": "Question", "name": "¿Puede esta página medir un campo magnético con mi teléfono?", "acceptedAnswer": {"@type": "Answer", "text": "No, esta página no puede medir un campo magnético. Los navegadores web no pueden leer el magnetómetro del iPhone, así que solo convierte números. La app Gaussmark lee el magnetómetro y detecta hierro, acero e imanes."}}]}</script>
+</head><body><main>
+<nav><a href="./">Gaussmark</a><a href="magnetic-field-unit-converter.html">Conversor de unidades</a><a href="how-to-find-a-stud-with-your-phone.html">Encontrar un montante</a><a href="../can-a-phone-detect-gold.html">Teléfonos y oro</a><a href="../support">Soporte</a></nav>
+<p class="k">Herramienta gratuita · funciona en el navegador</p>
+<h1>Conversor de unidades de campo magnético</h1>
+<p>Convierte un campo magnético entre gauss, tesla, militesla, microtesla, nanotesla y miligauss. Escribe un valor y todas las unidades se actualizan.</p>
+
+<form class="tool" onsubmit="return false">
+<div class="grid">
+<div><label for="v">Valor</label><input id="v" type="text" inputmode="decimal" value="50" autocomplete="off" aria-describedby="vhelp"></div>
+<div><label for="u">Unidad</label><select id="u"></select></div></div>
+<p class="note" id="vhelp">Decimales o notación científica, como 0,5 o 2,5e-5.</p>
+<table aria-live="polite"><caption class="note" style="text-align:left">Equivale a</caption><tbody id="out"></tbody></table>
+</form>
+
+<h2>Intensidades típicas de campo magnético</h2>
+<p>Valores aproximados, solo el orden de magnitud. Los campos disminuyen rápido con la distancia, así que la cifra depende de lo cerca que estés.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Intensidades típicas de campo magnético"><table><thead><tr><th scope="col">Fuente</th><th scope="col">µT</th><th scope="col">Gauss</th><th scope="col">Tesla</th></tr></thead><tbody>
+<tr><td>Campo terrestre en la superficie</td><td>25–65</td><td>0,25–0,65</td><td>2,5–6,5 × 10⁻⁵</td></tr>
+<tr><td>Cambio que la sensibilidad Alta de Gaussmark marca como metal</td><td>3</td><td>0,03</td><td>3 × 10⁻⁶</td></tr>
+<tr><td>Imán de nevera, en su superficie</td><td>unos 5.000</td><td>unos 50</td><td>unos 0,005</td></tr>
+<tr><td>Imán pequeño de neodimio, en su superficie</td><td>200.000–500.000</td><td>2.000–5.000</td><td>0,2–0,5</td></tr>
+<tr><td>Imán de altavoz, en el entrehierro</td><td>unos 1.000.000</td><td>unos 10.000</td><td>unos 1</td></tr>
+<tr><td>Equipo de resonancia magnética de hospital</td><td>1.500.000–3.000.000</td><td>15.000–30.000</td><td>1,5–3</td></tr>
+<tr><td>Imanes de laboratorio estáticos más potentes</td><td>unos 45.000.000</td><td>unos 450.000</td><td>unos 45</td></tr>
+</tbody></table></div>
+
+<h2>Cómo usarlo</h2>
+<p>Escribe el número que tienes y elige su unidad. Todas las demás unidades aparecen debajo, redondeadas a cuatro cifras significativas. Los valores muy grandes y muy pequeños se escriben en potencias de diez: 2,5 × 10⁻⁵ T significa 0,000025 T, es decir, 25 µT.</p>
+<p>Las conversiones habituales son fáciles de recordar: 1 tesla = 10.000 gauss, 1 gauss = 100 µT y 1 µT = 10 mG. Las apps de teléfono, Gaussmark incluida, suelen mostrar microtesla. Los gaussímetros para imanes suelen medir en gauss o militesla, y los medidores de EMF, en miligauss.</p>
+<h2>Qué significan las unidades</h2>
+<p>Todas estas unidades miden la densidad de flujo magnético, la intensidad de un campo magnético en un punto, que se escribe B. El tesla (T) es la unidad del SI. El gauss (G) es la unidad CGS más antigua y sigue siendo habitual en las fichas técnicas de imanes: 1 G es exactamente 0,0001 T. El campo terrestre es de alrededor de medio gauss, por eso los campos pequeños suelen darse en microtesla o miligauss.</p>
+<p>Esta página solo convierte números. <strong>Los navegadores web no pueden leer el magnetómetro del iPhone</strong>, así que ninguna página web puede medir un campo ni encontrar metal en un iPhone. Para eso, la app Gaussmark lee el magnetómetro directamente. Para ver qué puede detectar un teléfono y qué no, lee <a href="../can-a-phone-detect-gold.html">Can a phone detect gold?</a> (en inglés; no puede) y <a href="how-to-find-a-stud-with-your-phone.html">cómo encontrar un montante con el teléfono</a>.</p>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuántos gauss tiene un tesla?</h3>
+<p>Un tesla son 10.000 gauss, así que un gauss es 0,0001 T, o 100 µT.</p>
+<h3>¿Cómo convierto microtesla a miligauss?</h3>
+<p>Para pasar de microtesla a miligauss, multiplica por 10. Un microtesla son 10 miligauss, así que el campo terrestre de unos 50 µT equivale a unos 500 mG.</p>
+<h3>¿Qué intensidad tiene el campo magnético de la Tierra?</h3>
+<p>El campo magnético de la Tierra mide de 25 a 65 µT (0,25 a 0,65 G) en la superficie: es más débil cerca del ecuador y más fuerte cerca de los polos magnéticos.</p>
+<h3>¿Puede esta página medir un campo magnético con mi teléfono?</h3>
+<p>No, esta página no puede medir un campo magnético. Los navegadores web no pueden leer el magnetómetro del iPhone, así que solo convierte números. La app Gaussmark lee el magnetómetro y detecta hierro, acero e imanes.</p>
+
+<div class="cta"><h2>La versión completa en el iPhone</h2>
+<p>Gaussmark lee el magnetómetro de tu iPhone y muestra el campo en µT, con cuánto se aleja del cero que fijas. Pasa la parte superior del teléfono por una pared o el suelo y encuentra hierro, acero e imanes a pocos centímetros: tornillos en los montantes, clavos, una aguja caída. No detecta oro, plata, cobre ni aluminio, y no puede saber a qué profundidad está algo. El detector es gratis y sin anuncios; Gaussmark Pro, una compra única, añade el sonido del detector y una gráfica del campo con exportación CSV.</p>
+<p><a class="btn" href="https://apps.apple.com/app/id6841320707?ct=web-gaussmark-es">Descargar Gaussmark en el App Store</a></p></div>
+<footer>© 2026 Scott Zhu (nombre de desarrollador en el App Store: 建慧 朱) · <a href="../privacy">Privacidad</a> · <a href="../support">Soporte</a> · <a href="https://scottzhu.com/apps.html">Más apps</a><!--langs--><br><span class="langs"><a href="../magnetic-field-unit-converter.html" hreflang="en" lang="en">English</a> · <a href="../de/magnetic-field-unit-converter.html" hreflang="de" lang="de">Deutsch</a> · <span lang="es" aria-current="page">Español</span> · <a href="../fr/magnetic-field-unit-converter.html" hreflang="fr" lang="fr">Français</a> · <a href="../ja/magnetic-field-unit-converter.html" hreflang="ja" lang="ja">日本語</a> · <a href="../ko/magnetic-field-unit-converter.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/magnetic-field-unit-converter.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/magnetic-field-unit-converter.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../field.js"></script>
+<script>
+(function () {
+  var F = window.Field, $ = function (id) { return document.getElementById(id); };
+  F.UNITS.forEach(function (u) { var o = document.createElement("option"); o.value = u.id; o.textContent = u.name; if (u.id === "uT") o.selected = true; $("u").appendChild(o); });
+  function update() {
+    var raw = $("v").value.trim().replace(/\s/g, "");
+    if (raw.indexOf(",") >= 0) raw = raw.replace(/\./g, "").replace(/,/g, ".");
+    raw = raw.replace(/\u00d7\s*10\^?/, "e");
+    var v = Number(raw), from = $("u").value;
+    if (raw === "" || !isFinite(v)) { $("v").setAttribute("aria-invalid", "true"); $("out").innerHTML = '<tr><td>Escribe un número</td><td></td></tr>'; return; }
+    $("v").removeAttribute("aria-invalid");
+    var rows = "";
+    F.UNITS.forEach(function (u) { if (u.id !== from) rows += "<tr><td>" + u.name + "</td><td>" + F.format(F.convert(v, from, u.id)) + "</td></tr>"; });
+    $("out").innerHTML = rows;
+  }
+  $("v").addEventListener("input", update); $("u").addEventListener("change", update);
+  update();
+})();
+</script></body></html>
